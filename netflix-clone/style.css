@@ -1,0 +1,515 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+/* .main{
+    background-image: url("./images/bg.jpg");
+    height: 100vh;
+    position: relative;
+    background-position: center center;
+    /* background-size: max(1200px , 100vw) ; */
+    /* background-size: 1920px auto;
+    background-repeat: no-repeat; */
+
+/* } */ 
+.main{
+    background-image: url("./images/bg.jpg");
+    height: 100vh;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    max-width: 1920px;
+    margin: 0 auto;
+    
+}
+@media (min-width: 960px) {
+    nav {
+        padding: 0 80px;
+    }
+}
+
+@media (min-width: 1280px) {
+    nav {
+        padding: 0 148px;
+    }
+    
+
+
+}
+
+@media (min-width: 1920px) {
+    nav {
+        padding: 0 354px;
+    }
+}
+
+
+
+body{
+    background-color: black;
+}
+@media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
+}
+/* @media screen and (max-width:1280px) {
+    .first> div :nth-child(1){
+        font-size: 10px;
+    }
+    
+} */
+
+@media (max-width: 600px) {
+    .input-div {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+
+    .input-text {
+        width: 100%;
+        padding: 12px;
+    }
+
+    .red-bnt-gs {
+        width: 100%;
+        justify-content: center;
+    }
+    .input-text{
+        padding: 0px 0px;
+
+    }
+}
+@media (max-width: 768px) {
+    .secImg {
+        max-width: 100%;
+    }
+
+    .secImg video {
+        width: 74%;
+        top: 22%;
+        left: 13%;
+    }
+}
+
+
+@media screen and (max-width:1920px) {
+    
+    
+    .text> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .text> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .text> :nth-child(3) {
+        font-size: 18px;
+    }
+    .main {
+        background-size: cover;
+    }
+}
+
+/* @media screen and (min-width:1920px) {
+    nav{
+        padding: 0 22.125rem
+    }
+    
+} */
+
+.main .box{
+    height: 100vh;
+    width: 100%;
+    opacity: 0.7;
+    position: absolute;
+    top: 0;
+    background-color: black;
+
+}
+
+.container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+
+/* nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    height: 62px;
+    position: relative;
+    top: 15px;
+} */
+nav {
+    position: relative;
+    z-index: 10;
+    top: 15px;
+}
+
+.nav-inner {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 32px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+}
+
+/* nav{ */
+    /* background-color: aliceblue; */
+    /* display: flex;
+    justify-content: space-between;
+    
+    
+    align-items: center;
+    max-width: 60vw;
+    margin: auto;
+    height: 62px;
+    position: relative;
+    top: 15px;
+   
+
+} */
+.logo{
+    /* margin-top: 35px; */
+    height: 2.5rem;
+    width: 9.25rem;
+    position: relative;
+    z-index: 10;
+    
+
+}
+nav button{
+    position: relative;
+    z-index: 10;
+}
+.text{
+    display: flex;
+    position: relative;
+    height: calc(100% - 100px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    gap: 24px;
+    padding: 0 30px;
+}
+
+.text> :nth-child(1){
+    color: white;
+    font-size: 48px;
+    text-align: center;
+}
+.text> :nth-child(2){
+    color: white;
+    font-size: 24px;
+    text-align: center;
+}
+.text> :nth-child(3){
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+.input-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.input-text{
+    background-color: rgba(23, 23, 23, 0.1);
+    border: 1px solid rgb(120, 116, 116);
+    /* padding: 8px 55px 7px 4px; */
+    padding: 13px 133px 13px 6px;
+    border-radius: 2px;
+   
+
+}
+.input-text::placeholder{
+    font-size: 10px;
+    
+
+}
+.input-text:active{
+    outline: 2px solid white;
+
+}
+.red-bnt-gs{
+    /* padding: 9px 15px 9px 15px; */
+    /* padding: 13px 33px 13px 33px; */
+    padding: 10px 28px 10px 28px;
+    background-color: red;
+    color: white;
+    /* font-size: 14px; */
+    font-size: 20px;
+    border: none;
+    border-radius: 2px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.red-bnt-gs svg{
+    height: 16px;
+}
+
+.saperation{
+    height: 5px;
+    width: 100%;
+    background-color: gray;
+    position: relative;
+    z-index: 10;
+
+}
+
+.first{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    color: white;
+    background-color: black;
+    max-width: 1920px;
+    padding: 0 32px;
+    gap: 40px;
+    /* flex-wrap: wrap; */
+
+    
+
+
+}
+@media screen and  (max-width:1000px) {
+    .first{
+        flex-wrap: wrap;
+    }
+    
+}
+
+.secImg {
+    position: relative;
+    width: 100%;
+    max-width: 555px;
+    margin: auto;
+    flex-shrink: 0;
+}
+
+.secImg img {
+    width: 100%;
+    height: auto;
+    display: block;
+    z-index: 2;
+    position: relative;
+    
+}
+
+.secImg video {
+    position: absolute;
+
+    /* Netflix accurate values */
+    width: 73%;
+    height: auto;
+
+    top: 22%;
+    left: 13%;
+    z-index: 1;
+}
+.first >div{
+
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0px;
+    flex-wrap: wrap;
+    
+}
+.first> div :nth-child(1){
+    font-size: 48px;
+    font-weight: bolder;
+    padding: 13px 0px;
+    
+}
+.first >div :nth-child(2){
+    font-size: 24px;
+    
+
+}
+@media screen and  (max-width:1800px) {
+    .first{
+        width: 74vw;
+    }
+    
+}
+@media screen and (max-width:1340px) {
+    .secImg {
+        flex-shrink: 1;
+    }
+    .first{
+        flex-wrap: wrap;
+    }
+    
+}
+
+@media screen and  (max-width:1000px) {
+    .first{
+        flex-wrap: wrap;
+    }
+    
+}
+@media screen and  (max-width:500px) {
+    .first> div :nth-child(1){
+        font-size: 24px;
+
+    }
+    .first> div :nth-child(2){
+        font-size: 16px;
+    }
+
+    
+    
+}
+@media screen and  (max-width:600px) {
+    .red-bnt-gs {
+            width: 170px;
+        padding: 17px 12px;
+    
+    }
+
+    
+}
+
+/* 
+.secImg{
+    position: relative;
+    
+    
+
+
+}
+.secImg img{
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 555px;
+}
+.secImg video{
+    position: absolute;
+    max-width: 403px;
+    width: 73%;
+    left: 13%;
+    top: 26%;
+    /* top: 133px;
+    left: 75px; */
+    
+/* }  */
+
+
+
+.sec{
+    
+    background-color: black;
+    color: white;
+    padding: 34px;
+}
+.sec h2{
+    text-align: center;
+    font-size: 48px;
+
+}
+.faqbox{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 1s ease-out;
+    margin: 14px auto;
+    max-width: 60vw;
+    padding: 24px;
+    background-color: #2d2d2d;
+
+
+}
+
+.aa{
+    display: block;
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+
+footer{
+    background-color: black;
+    max-width: 60vw;
+    padding: 60px;
+    margin: auto;
+    color: white;
+}
+footer .question {
+    margin-top: 34px 0;
+    margin-bottom: 15px;
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+
+    
+
+} 
+.footer-item a{
+    display: block;
+    color: #b3b3b3;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+/* footer {
+    background-color: black;
+    width: 100%;
+    padding: 60px;
+    color: white;
+}
+
+footer .question {
+    margin: 34px 0;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.footer-item a {
+    display: block;
+    color: #b3b3b3;
+    margin-bottom: 8px;
+    font-size: 14px;
+    text-decoration: none;
+} */
+
+.button-language {
+    margin-top: 20px;
+    
+}
+.button-language button{
+    color: white;
+    border: 1px solid gray;
+    background-color: transparent;
+    padding: 8px 22px;
+    border-radius: 2px;
+    font-size: 16px;
+}
